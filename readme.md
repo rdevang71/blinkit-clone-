@@ -1,6 +1,6 @@
-# 🛒 Blinkit Clone - Fast Grocery Delivery Web App
+# Blinkit Clone - MERN Stack
 
-A meticulously crafted, pixel-perfect clone of the Blinkit grocery delivery platform, built with pure HTML and CSS. This project showcases modern front-end development practices, delivering a seamless and responsive user experience across all devices.
+A full-stack e-commerce application built with **MongoDB**, **Express**, **React**, and **Node.js**.
 
 🔗 **Live Demo**  
 [![Live Demo](https://img.shields.io/badge/%20Live%20Demo-Visit%20Site-brightgreen?style=for-the-badge&logo=vercel)](https://blinkit-swart.vercel.app/)  

@@ -1,0 +1,63 @@
+{
+  "info": {
+    "name": "Blinkit Clone API",
+    "description": "MERN Stack Ecommerce API",
+    "version": "1.0.0"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/health"
+      }
+    },
+    {
+      "name": "Auth - Register",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:5000/api/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"John Doe\", \"email\": \"john@test.com\", \"password\": \"password123\"}"
+        }
+      }
+    },
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:5000/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\": \"john@test.com\", \"password\": \"password123\"}"
+        }
+      }
+    },
+    {
+      "name": "Products - Get All",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/products"
+      }
+    },
+    {
+      "name": "Products - Get by ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/products/{{productId}}"
+      }
+    },
+    {
+      "name": "Products - Create",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:5000/api/products",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"New Product\", \"price\": 299, \"description\": \"Amazing product\", \"countInStock\": 10, \"category\": \"Electronics\"}"
+        }
+      }
+    }
+  ]
+}
